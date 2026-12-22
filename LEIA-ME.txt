@@ -1,0 +1,26 @@
+LP CALÍOPE ASSESSORIA - VISTO AMERICANO DE TURISMO
+
+COMO SUBIR (Hostinger): extraia o zip dentro de public_html. O index.html fica na raiz.
+
+FALTA PREENCHER
+1. PIXEL_ID (topo de assets/js/main.js): cole o ID do Meta Pixel. Vazio = pixel desligado.
+2. og:image (index.html): troque pelo endereço completo, https://SEU-DOMINIO/assets/img/og.jpg, para a prévia aparecer no WhatsApp.
+3. CNPJ: inclua no rodapé quando houver.
+
+JÁ CONFIGURADO (topo de assets/js/main.js)
+- WHATSAPP: 5585986244440 (Sheyla)
+- VALOR: 297 (assessoria por solicitante). Se mudar, troque também os textos do index.html.
+
+EVENTOS DO PIXEL
+- PageView: ao abrir a página
+- InitiateCheckout: primeira resposta no passaporte
+- ViewContent: ao ver a seção de valor (value 297, BRL)
+- Lead: clique em "Enviar para a Sheyla" (value = pessoas x 297 quando o motivo é lazer)
+- Contact: clique nos demais botões de WhatsApp
+
+ORIGEM DO ANÚNCIO
+Se o link do anúncio tiver utm_source, utm_campaign ou utm_content, a mensagem do passaporte termina com "Origem: ...".
+Exemplo: https://SEU-DOMINIO/?utm_source=meta&utm_campaign=visto
+
+POLÍTICA DE PRIVACIDADE
+O texto está em privacidade.html. A cliente precisa ler e aprovar antes de publicar.

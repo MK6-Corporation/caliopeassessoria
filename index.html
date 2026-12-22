@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visto americano de turismo | Calíope Assessoria</title>
+<meta name="description" content="Assessoria especializada em visto americano de turismo: primeiro visto e renovação. 11 anos de experiência, atendimento online para todo o Brasil. R$ 297 por solicitante, em até 3x sem juros.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Visto americano de turismo | Calíope Assessoria">
+<meta property="og:description" content="Primeiro visto ou renovação, com assessoria especializada do formulário à entrevista.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="theme-color" content="#0f2852">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/caliope-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <a href="#inicio" class="logo"><img src="assets/img/logo-caliope.svg" alt="Calíope Assessoria" width="595" height="465"></a>
+  <nav aria-label="Seções">
+    <a href="#assessoria">Assessoria</a>
+    <a href="#caminhos">Primeiro visto e renovação</a>
+    <a href="#valor">Valor</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn btn-line" data-wa href="https://wa.me/5585986244440" target="_blank" rel="noopener">Falar com a Sheyla</a>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-txt">
+    <h1>Visto americano de turismo</h1>
+    <p class="lead">Primeiro visto ou renovação, com quem faz isso há 11 anos. Carimbe seu passaporte e receba seu atendimento pelo WhatsApp.</p>
+  </div>
+
+  <div class="stage" aria-hidden="true">
+    <div class="photo"></div>
+    <div class="book-wrap">
+      <div class="shadow"></div>
+      <div class="book" id="book">
+        <div class="under"></div>
+        <i class="lf l1"></i><i class="lf l2"></i><i class="lf l3"></i><i class="lf l4"></i>
+        <div class="page right">
+          <div class="stamp s1" id="st1"></div>
+          <div class="stamp s2" id="st2"></div>
+          <div class="stamp s3" id="st3"></div>
+          <span class="pg">Carimbos da sua viagem</span>
+        </div>
+        <div class="flip">
+          <div class="cover"></div>
+          <div class="page left">
+            <p class="pt">Minha viagem</p>
+            <dl>
+              <div><dt>Viajante</dt><dd id="d-nome">Seu nome</dd></div>
+              <div><dt>Destino</dt><dd>Estados Unidos</dd></div>
+              <div><dt>Processo</dt><dd id="d-tipo"></dd></div>
+              <div><dt>Motivo</dt><dd id="d-motivo"></dd></div>
+              <div><dt>Viajantes</dt><dd id="d-qtd"></dd></div>
+            </dl>
+            <p class="mrz" id="mrz"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <form class="quiz" id="quiz" novalidate>
+    <div class="q" data-q="1">
+      <h2 tabindex="-1">É seu primeiro visto ou renovação?</h2>
+      <div class="opts two">
+        <button type="button" data-k="tipo" data-v="Primeiro visto"><b>Primeiro visto</b><span>Nunca tive visto americano</span></button>
+        <button type="button" data-k="tipo" data-v="Renovação"><b>Renovação</b><span>Já tive e quero renovar</span></button>
+      </div>
+    </div>
+    <div class="q" data-q="2" hidden>
+      <h2 tabindex="-1">Qual é o motivo da viagem?</h2>
+      <div class="opts three">
+        <button type="button" data-k="motivo" data-v="Viagem a lazer"><b>Lazer</b><span>Férias, passeio, família</span></button>
+        <button type="button" data-k="motivo" data-v="Estudos"><b>Estudos</b><span>Curso ou intercâmbio</span></button>
+        <button type="button" data-k="motivo" data-v="Trabalho"><b>Trabalho</b><span>Compromisso profissional</span></button>
+      </div>
+    </div>
+    <div class="q" data-q="3" hidden>
+      <h2 tabindex="-1">Quantas pessoas vão, e de que idade?</h2>
+      <div class="ages" id="ages"></div>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button type="button" class="btn btn-red" id="go4" disabled>Carimbar viajantes</button>
+    </div>
+    <div class="q" data-q="4" hidden>
+      <h2 tabindex="-1">Passaporte pronto. Qual é o seu nome?</h2>
+      <p class="note" id="note" hidden></p>
+      <div class="send">
+        <input id="nome" name="nome" autocomplete="given-name" maxlength="28" aria-label="Seu nome" placeholder="Seu nome">
+        <a class="btn btn-red" id="enviar" href="https://wa.me/5585986244440" target="_blank" rel="noopener">Enviar para a Sheyla</a>
+      </div>
+      <p class="fine">Abre o WhatsApp com suas respostas já escritas. Nada é enviado antes de você tocar em enviar por lá. <a href="privacidade.html" target="_blank">Política de privacidade</a></p>
+    </div>
+    <div class="prog">
+      <button type="button" id="back" hidden>Voltar</button>
+      <span id="pcount">Pergunta 1 de 4</span>
+      <div class="bar"><i id="pbar"></i></div>
+    </div>
+  </form>
+</section>
+
+<section class="board-sec" id="assessoria">
+  <svg class="swoosh" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path fill="#861414" d="M0 96C420 150 980 140 1440 0V150H0Z"/><path fill="#0f2852" d="M0 118C460 168 1010 156 1440 34V150H0Z"/></svg>
+  <div class="wrap">
+    <h2>Você viaja. O processo fica com a gente.</h2>
+    <p class="lead">Do formulário à entrevista, cada etapa do seu visto de turismo tem alguém da Calíope ao seu lado.</p>
+    <ol class="board" id="board">
+      <li data-w="DS-160"><h3>DS-160</h3><p>Preenchimento do formulário oficial do visto americano com as suas informações.</p></li>
+      <li data-w="AGENDAMENTO"><h3>Agendamento</h3><p>Marcação das datas do seu processo, para você saber quando e onde comparecer.</p></li>
+      <li data-w="ENTREVISTA"><h3>Entrevista</h3><p>Orientação para você responder com clareza e sinceridade, sem decorar nada.</p></li>
+      <li data-w="PROCESSO"><h3>Processo</h3><p>Acompanhamento humano e online, onde quer que você more no Brasil.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="paths" id="caminhos">
+  <div class="wrap">
+    <h2>Primeiro visto ou renovação: o que muda</h2>
+    <div class="tickets">
+      <article class="ticket navy">
+        <div class="tk-main">
+          <h3>Primeiro visto</h3>
+          <p class="big">Entrevista presencial</p>
+          <ul>
+            <li>A regra geral pede entrevista no consulado, também para menores de 14 e maiores de 79 anos.</li>
+            <li>Cada viajante tem o próprio formulário DS-160.</li>
+            <li>A Calíope preenche, agenda e prepara você para o dia.</li>
+          </ul>
+        </div>
+        <div class="tk-stub"><p>Para quem nunca teve visto americano</p><a href="#inicio" class="btn btn-white" data-start="Primeiro visto">Começar meu primeiro visto</a></div>
+      </article>
+      <article class="ticket red">
+        <div class="tk-main">
+          <h3>Renovação</h3>
+          <p class="big">Possível isenção de entrevista</p>
+          <ul>
+            <li>Vale para o visto de turismo vencido há no máximo 12 meses.</li>
+            <li>Você precisava ter 18 anos ou mais quando ele foi emitido, entre outros critérios.</li>
+            <li>Mesmo assim, o consulado pode chamar para entrevista. A Calíope confere o seu caso.</li>
+          </ul>
+        </div>
+        <div class="tk-stub"><p>Para quem já tem ou já teve o visto</p><a href="#inicio" class="btn btn-white" data-start="Renovação">Começar minha renovação</a></div>
+      </article>
+    </div>
+    <p class="fine src">Regras do <a href="https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html" target="_blank" rel="noopener">Departamento de Estado dos EUA</a>, em vigor desde 1º de outubro de 2025 e sujeitas a mudança.</p>
+  </div>
+</section>
+
+<section class="price" id="valor">
+  <div class="wrap">
+    <div>
+      <h2>Assessoria completa por solicitante</h2>
+      <p class="num"><small>R$</small>297</p>
+      <p class="lead">Em até 3x sem juros, para primeiro visto ou renovação.</p>
+      <a class="btn btn-white" href="#inicio" data-start="">Montar meu passaporte</a>
+      <p class="fine">Taxas consulares e governamentais não inclusas.</p>
+    </div>
+    <ul class="inc">
+      <li>Preenchimento do DS-160</li>
+      <li>Agendamento</li>
+      <li>Orientação para entrevista</li>
+      <li>Acompanhamento do processo</li>
+    </ul>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="wrap">
+    <div class="years"><b>11</b><span>anos de experiência em assessoria de vistos</span></div>
+    <figure>
+      <blockquote>“Tiraram todas as dúvidas, nos transmitiram muita confiança”</blockquote>
+      <figcaption><b>Raisa Faria</b>, em avaliação no Google. Fez o visto dela, o do marido e o da bebê com a Calíope.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <h2>Dúvidas de quem vai tirar o visto</h2>
+    <div class="qa">
+      <details open><summary>A Calíope garante a aprovação do visto?</summary><p>Não, e ninguém pode garantir. A decisão é sempre da autoridade consular. O que a assessoria faz é cuidar para que formulário, agendamento e preparação estejam em ordem.</p></details>
+      <details><summary>O atendimento é presencial?</summary><p>É online, para todo o Brasil. Você conversa com a equipe pelo WhatsApp, de onde estiver.</p></details>
+      <details><summary>Criança também precisa de visto e entrevista?</summary><p>Sim. Cada viajante precisa do próprio visto e, pela regra atual, menores de 14 anos também passam por entrevista no primeiro visto. Diga as idades no passaporte acima para receber a orientação certa.</p></details>
+      <details><summary>Quero estudar ou trabalhar nos EUA. O visto de turismo serve?</summary><p>Em geral, estudo e trabalho pedem outras categorias de visto. Marque o motivo da viagem e a Sheyla orienta você antes de começar.</p></details>
+      <details><summary>O valor de R$ 297 inclui a taxa do consulado?</summary><p>Não. R$ 297 é o valor da assessoria por solicitante. As taxas consulares e governamentais são pagas à parte.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <div class="end-photo" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2>Sua próxima viagem começa no visto</h2>
+    <p class="lead">Fale direto com a Sheyla pelo WhatsApp: (85)&nbsp;98624&#8209;4440</p>
+    <a class="btn btn-white" data-wa href="https://wa.me/5585986244440" target="_blank" rel="noopener">Falar com a Sheyla</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img loading="lazy" src="assets/img/logo-caliope-branco.svg" alt="Calíope Assessoria" width="595" height="465">
+    <p><a href="https://www.instagram.com/caliopeassessoria/" target="_blank" rel="noopener">@caliopeassessoria</a><br>WhatsApp (85) 98624-4440<br><a href="privacidade.html">Política de privacidade</a></p>
+    <p class="fine">A Calíope é uma empresa privada de assessoria, sem vínculo com o governo dos Estados Unidos. A concessão do visto é de responsabilidade das autoridades consulares.</p>
+  </div>
+</footer>
+
+<a class="float" data-wa href="https://wa.me/5585986244440" target="_blank" rel="noopener" aria-label="Falar com a Sheyla no WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3.5 20.5l1.3-4.4A8.6 8.6 0 1 1 8 19.3z"/><path d="M8.7 8.2c-.6 3.6 3.4 7.6 7 7l.4-1.9-2.2-1-1 1c-1-.4-2-1.4-2.4-2.4l1-1-1-2.2z"/></svg></a>
+</body>
+</html>
